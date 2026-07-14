@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f9ff">
+    <link rel="icon" href="iconos/amor.png" type="image/png">
+    <title>Para Ti LUZ ❤️</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sobre.css">
+    <link rel="stylesheet" href="css/animaciones.css">
+</head>
+
+<body>
+    <!-- Música -->
+    <audio id="musica" loop preload="auto" playsinline>
+        <source src="musica/Corazon-de-Miel.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Control de Música -->
+    <div id="musicPlayer">
+        <button id="playButton" type="button" aria-label="Música">▶</button>
+        <input id="volumeSlider" type="range" min="0" max="1" step="0.01" value="0.60" aria-label="Volumen">
+    </div>
+
+    <!-- Corazones -->
+    <div id="hearts"></div>
+
+    <!-- Pétalos -->
+    <div id="petals"></div>
+
+    <!-- Pantalla de contraseña -->
+    <section id="passwordScreen" class="screen active">
+        <h1 class="titulo">Una pequeña sorpresa ❤️</h1>
+        <p class="subtitulo">Ingresa nuestra contraseña</p>
+
+        <div id="inputDisplay" class="display">••••</div>
+
+        <div class="keypad">
+            <button onclick="enterDigit('1')">1</button>
+            <button onclick="enterDigit('2')">2</button>
+            <button onclick="enterDigit('3')">3</button>
+
+            <button onclick="enterDigit('4')">4</button>
+            <button onclick="enterDigit('5')">5</button>
+            <button onclick="enterDigit('6')">6</button>
+
+            <button onclick="enterDigit('7')">7</button>
+            <button onclick="enterDigit('8')">8</button>
+            <button onclick="enterDigit('9')">9</button>
+
+            <div></div>
+            <button onclick="enterDigit('0')">0</button>
+            <div></div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="envelopeScreen" class="screen">
+        <div id="envelope">
+            <div class="front"></div>
+            <div class="flap"></div>
+            <div class="letter">
+                <span>💌</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carta -->
+    <section id="letterScreen" class="screen">
+        <div class="paper">
+            <h2>Mi Querida Luz ❤️</h2>
+            <p id="typingText"></p>
+            <button id="loveButton" type="button">❤️ Siempre tuyo</button>
+        </div>
+    </section>
+
+    <div id="finalMessage">
+        <div class="finalCard">
+            <div class="finalGlow finalGlowOne"></div>
+            <div class="finalGlow finalGlowTwo"></div>
+
+            <p class="finalEyebrow">14 • Julio • 2026</p>
+            <h1>❤️ Feliz Primer Aniversario ❤️</h1>
+            <p class="finalText">
+                Gracias por regalarme el mejor año de mi vida.
+                Cada día contigo ha sido un regalo y este es solo
+                el comienzo de muchísimos aniversarios juntos.
+            </p>
+
+            <div class="anniversaryStats">
+                <div class="statGlass">
+                    <span id="daysTogether">365</span>
+                    <small>Días juntos</small>
+                </div>
+                <div class="statGlass">
+                    <span id="nextAnniversaryDays">365</span>
+                    <small>Para el segundo aniversario</small>
+                </div>
+            </div>
+
+            <div class="nextDate">
+                <span>Próximo aniversario</span>
+                <strong>14 • Julio • 2027</strong>
+            </div>
+
+            <div class="memoryAlbum" aria-live="polite">
+                <button id="photoStack" class="photoStack" type="button" aria-label="Ver siguiente recuerdo">
+                    <figure class="memoryPhoto active">
+                        <img src="imagenes/20250625_221618.jpg" alt="Recuerdo 1">
+                    </figure>
+                    <figure class="memoryPhoto">
+                        <img src="imagenes/20250625_221950.jpg" alt="Recuerdo 2">
+                    </figure>
+                    <figure class="memoryPhoto">
+                        <img src="imagenes/IMG_20250701_210743_113.webp" alt="Recuerdo 3">
+                    </figure>
+                    <figure class="memoryPhoto">
+                        <img src="imagenes/IMG-20250926-WA0046.jpg" alt="Recuerdo 4">
+                    </figure>
+                    <figure class="memoryPhoto">
+                        <img src="imagenes/20251022_204349.jpg" alt="Recuerdo 5">
+                    </figure>
+                    <figure class="memoryPhoto">
+                        <img src="imagenes/20251022_225257.jpg" alt="Recuerdo 6">
+                    </figure>
+                    <figure class="memoryPhoto">
+                        <img src="imagenes/20260206_083049.jpg" alt="Recuerdo 7">
+                    </figure>
+                    <figure class="memoryPhoto">
+                        <img src="imagenes/20260411_141419.jpg" alt="Recuerdo 8">
+                    </figure>
+                </button>
+
+                <div class="photoCounter">
+                    <span id="currentPhoto">1</span>/<span id="totalPhotos">8</span>
+                </div>
+            </div>
+
+            <p class="finalSignature">
+                Con todo mi amor,<br>
+                Tu niño ❤️
+            </p>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="js/script.js"></script>
+    <script src="js/musica.js"></script>
+    <script src="js/maquina.js"></script>
+    <script src="js/petalos.js"></script>
+    <script src="js/final.js"></script>
+</body>
+
+</html>
